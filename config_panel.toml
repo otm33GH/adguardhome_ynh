@@ -35,7 +35,7 @@ help.fr = "Si activé, quiconque connaissant l'adresse de votre serveur pourra l
 name.en = "Extra tools"
 name.fr = "Outils"
 
-[main.extra.new_password]
+[main.extra.password]
 ask.en = "Set a new admin password"
 ask.fr = "Changer le mot de passe administrateur"
 type = "string"
